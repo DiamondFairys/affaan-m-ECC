@@ -1,0 +1,4 @@
+# Kanıt dosyaları kişisel bilgi içerebilir; depoya eklenmez.
+atlas-kanit-*.json
+atlas-rapor*
+atlas-proje*
